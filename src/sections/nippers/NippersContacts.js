@@ -48,22 +48,22 @@ const nippersContactsContent = [
 	<tbody>
 		<tr>
 			<td>Junior Activity Chair</td>
-			<td>Rachael Gaynes</td>
-			<td><a href="mailto:president@southcurlcurlslsc.com.au" rel="noopener noreferrer" target="_blank">nippers@southcurlcurlslsc.com.au</a></td>
+			<td>Charley Bailey</td>
+			<td><a href="mailto:nippers@southcurlcurlslsc.com.au" rel="noopener noreferrer" target="_blank">nippers@southcurlcurlslsc.com.au</a></td>
 		</tr>
 		<tr>
 			<td>Junior Activity Deputy</td>
-			<td>Charley Bailey</td>
-			<td><a href="mailto:president@southcurlcurlslsc.com.au" rel="noopener noreferrer" target="_blank">nippers@southcurlcurlslsc.com.au</a></td>
+			<td>Vacant</td>
+			<td>&nbsp;</td>
 		</tr>
 		<tr>
 			<td>Secretary/Registrar</td>
-			<td>Kirsten Quinn</td>
-			<td><a href="mailto:rippers@southcurlcurlslsc.com.au" rel="noopener noreferrer" target="_blank">rippers@southcurlcurlslsc.com.au</a></td>
+			<td>Cristina Cannon</td>
+			<td><a href="mailto:nippers@southcurlcurlslsc.com.au" rel="noopener noreferrer" target="_blank">nippers@southcurlcurlslsc.com.au</a></td>
 		</tr>
 		<tr>
-			<td>Information Officer</td>
-			<td>Graham Smith</td>
+			<td>Information/Tech Officer</td>
+			<td>Saul Carroll</td>
 			<td><a href="mailto:ict@southcurlcurlslsc.com.au" rel="noopener noreferrer" target="_blank">ict@southcurlcurlslsc.com.au</a></td>
 		</tr>
 		<tr>
@@ -72,9 +72,9 @@ const nippersContactsContent = [
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
-			<td>Clothing</td>
-			<td>Alison Donnan</td>
-			<td><a href="mailto:clothing@southcurlcurlslsc.com.au" rel="noopener noreferrer" target="_blank">clothing@southcurlcurlslsc.com.au</a></td>
+			<td>Clothing/Nippers Gear</td>
+			<td>Ryan Lonsdale</td>
+			<td><a href="mailto:shop@southcurlcurlslsc.com.au" rel="noopener noreferrer" target="_blank">shop@southcurlcurlslsc.com.au</a></td>
 		</tr>
 		<tr>
 			<td>Competition Registrar</td>

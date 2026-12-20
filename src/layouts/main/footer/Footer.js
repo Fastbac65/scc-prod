@@ -96,7 +96,7 @@ const Footer = () => {
           <Link color={theme.palette.mode === 'dark' ? 'secondary.lighter' : 'common.white'} href="mailto:mail@southcurlcurlslsc.com.au">
             mail@southcurlcurlslsc.com.au
           </Link>
-          &nbsp;&nbsp;&nbsp; |&nbsp;&nbsp;&nbsp; Tel: +61-2-99385430&nbsp;&nbsp;&nbsp; |&nbsp;&nbsp;&nbsp; Mail: P.O. Box 18, Freshwater NSW 2096
+          &nbsp;&nbsp;&nbsp; |&nbsp;&nbsp;&nbsp; Mail: P.O. Box 18, Freshwater NSW 2096
         </Typography>
         <Typography color="text-primary" pb={1} paragraph variant="caption">
           © Copyright 2026 | South Curl Curl Surf Life Saving club &nbsp;&nbsp;&nbsp;&nbsp;{' '}

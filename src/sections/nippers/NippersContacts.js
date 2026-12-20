@@ -92,14 +92,9 @@ const nippersContactsContent = [
 			<td>&nbsp;</td>
 		</tr>
 		<tr>
-			<td>Social Secretary</td>
-			<td>Trish Byrne</td>
-			<td>&nbsp;<a href="mailto:social@southcurlcurlslsc.com.au" rel="noopener noreferrer" target="_blank">social@southcurlcurlslsc.com.au</a></td>
-		</tr>
-		<tr>
-			<td>&lsquo;Rippers&rsquo;: Additional Needs Nippers</td>
+			<td>Rippers</td>
 			<td>Kirsten Quinn, Gordon Carroll</td>
-			<td>&quot;Rippers-Special Needs Group&quot;</td>
+			<td>&nbsp;<a href="mailto:rippers@southcurlcurlslsc.com.au" rel="noopener noreferrer" target="_blank">rippers@southcurlcurlslsc.com.au</a></td>
 		</tr>
 	</tbody>
 </table>

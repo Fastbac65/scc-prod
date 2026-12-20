@@ -78,7 +78,7 @@ const nippersContactsContent = [
 		</tr>
 		<tr>
 			<td>Competition Registrar</td>
-			<td>TBD</td>
+			<td>Melinda Garland</td>
 			<td>&nbsp;</td>
 		</tr>
 		<tr>

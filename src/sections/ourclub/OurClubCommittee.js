@@ -61,18 +61,18 @@ const ourCommittee = [
 		</tr>
 		<tr>
 			<td>Club Captain</td>
-			<td>Trent Rogers</td>
+			<td>Bjorn Shearer</td>
 			<td><a href="mailto:Captain@southcurlcurlslsc.com.au">Captain@southcurlcurlslsc.com.au</a></td>
 		</tr>
 		<tr>
 			<td>Nippers Chair</td>
-			<td>Rachael Gaynes</td>
+			<td>Charley Bailey</td>
 			<td><a href="mailto:Nippers@southcurlcurlslsc.com.au">Nippers@southcurlcurlslsc.com.au</a></td>
 		</tr>
 		<tr>
 			<td>Nippers Deputy</td>
-			<td>Charley Bailey</td>
-			<td><a href="mailto:Nippers@southcurlcurlslsc.com.au">Nippers@southcurlcurlslsc.com.au</a></td>
+			<td>Vacant</td>
+			<td>&nbsp;</td>
 		</tr>
 		<tr>
 			<td>Patrol Supervisor</td>
@@ -86,8 +86,8 @@ const ourCommittee = [
 		</tr>
 			<tr>
 			<td>Competitions</td>
-			<td>Michela Verwey</td>
-			<td><a href="mailto:Boatcaptain@southcurlcurlslsc.com.au">Competition@southcurlcurlslsc.com.au</a></td>
+			<td>Nicola Berry</td>
+			<td><a href="mailto:Competition@southcurlcurlslsc.com.au">Competition@southcurlcurlslsc.com.au</a></td>
 		</tr>
 		<tr>
 			<td>Boat Captain 1</td>
@@ -96,12 +96,12 @@ const ourCommittee = [
 		</tr>
 		<tr>
 			<td>Boat Captain 2</td>
-			<td>Mali Warneford</td>
+			<td>David Campbell</td>
 			<td><a href="mailto:Boatcaptain@southcurlcurlslsc.com.au">Boatcaptain@southcurlcurlslsc.com.au</a></td>
 		</tr>
 		<tr>
 			<td>First Aid Officer</td>
-			<td>Lisa Holland</td>
+			<td>Lisa Holland &amp; Danielle Van Dijk</td>
 			<td><a href="mailto:Firstaid@southcurlcurlslsc.com.au">Firstaid@southcurlcurlslsc.com.au</a></td>
 		</tr>
 		<tr>
@@ -111,7 +111,7 @@ const ourCommittee = [
 		</tr>
 		<tr>
 			<td>Gym Officer</td>
-			<td>Bjorn Shearer</td>
+			<td>Angus Campbell</td>
 			<td><a href="mailto:gym@southcurlcurlslsc.com.au">gym@southcurlcurlslsc.com.au</a></td>
 		</tr>
 		<tr>
@@ -156,7 +156,7 @@ const ourCommittee = [
 		</tr>
 		<tr>
 			<td>Technology Officer</td>
-			<td>Graham Smith</td>
+			<td>Saul Carroll</td>
 			<td><a href="mailto:ICT@southcurlcurlslsc.com.au">ICT@southcurlcurlslsc.com.au</a></td>
 		</tr>
 		<tr>
@@ -171,12 +171,12 @@ const ourCommittee = [
 		</tr>
 		<tr>
 			<td>Tour Manager</td>
-			<td>Lara Campbell</td>
+			<td>Georgina Wilson</td>
 			<td><a href="mailto:TourManager@southcurlcurlslsc.com.au">TourManager@southcurlcurlslsc.com.au</a></td>
 		</tr>
 		<tr>
 			<td>Complaints Officer</td>
-			<td>Michela Verwey</td>
+			<td>Jenny Drury</td>
 			<td><a href="mailto:Complaints@southcurlcurlslsc.com.au">Complaints@southcurlcurlslsc.com.au</a></td>
 		</tr>
 		<tr>

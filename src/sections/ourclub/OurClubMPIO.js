@@ -37,7 +37,7 @@ const mpioContent = [
   {
     icon: 'mdi:umbrella-beach',
     label: 'Our Members Protection Team',
-    text: `<p>Our club has a group of dedicated volunteers who look after member protection practices and issues.</p><p>Member Protection Information Officer (MPIO): <a href="mailto:MPIO@southcurlcurlslsc.com.au">Dave Alldis </a></p><p>Complaints Manager: <a href="mailto:complaints@southcurlcurlslsc.com.au">Michele Verwey </a></p><p>
+    text: `<p>Our club has a group of dedicated volunteers who look after member protection practices and issues.</p><p>Member Protection Information Officer (MPIO): <a href="mailto:MPIO@southcurlcurlslsc.com.au">Dave Alldis </a></p><p>Complaints Manager: <a href="mailto:complaints@southcurlcurlslsc.com.au">Jenny Drury </a></p><p>
     Child Safe Coordinator: <a href="mailto:childsafecoordinator@southcurlcurlslsc.com.au"> Lisa Settree </a></p>`,
   },
   {
